@@ -3,7 +3,7 @@
 
 package:
   name: r-paws.compute
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 3ad7eba53d9c29b81ccc7c8f6532403aa655e9dd4ba679e862a2f247ea9f6fcd
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
